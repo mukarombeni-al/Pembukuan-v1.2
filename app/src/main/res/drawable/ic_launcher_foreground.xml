@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Buku terbuka (pilihan A), aman di dalam zona 66dp adaptive icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#0F7A39"
+        android:pathData="M25,43V80c10,-3 20,-3 28,1 8,-4 18,-4 28,-1V43z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M53,40C45,36 35,36 28,39V76c8,-3 17,-3 25,1z"/>
+    <path android:fillColor="#E6F2EA"
+        android:pathData="M55,40C63,36 73,36 80,39V76c-8,-3 -17,-3 -25,1z"/>
+    <path android:fillColor="#9CCFB0"
+        android:pathData="M33,46c5,-1.5 10,-1 15,1v2.6c-5,-2 -10,-2.5 -15,-1zM33,54c5,-1.5 10,-1 15,1v2.6c-5,-2 -10,-2.5 -15,-1zM33,62c5,-1.5 10,-1 15,1v2.6c-5,-2 -10,-2.5 -15,-1z"/>
+    <path android:fillColor="#9CCFB0"
+        android:pathData="M60,47c5,-2 10,-2.5 15,-1v2.6c-5,-1.5 -10,-1 -15,1zM60,55c5,-2 10,-2.5 15,-1v2.6c-5,-1.5 -10,-1 -15,1zM60,63c5,-2 10,-2.5 15,-1v2.6c-5,-1.5 -10,-1 -15,1z"/>
+</vector>
